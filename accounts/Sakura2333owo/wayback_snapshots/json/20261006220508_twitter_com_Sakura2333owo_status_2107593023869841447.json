@@ -1,0 +1,315 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1508447794537070595",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Top level entities that describe a Brands industry",
+          "id": "45",
+          "name": "Brand Vertical"
+        },
+        "entity": {
+          "id": "781974597226799105",
+          "name": "B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+          "id": "30",
+          "name": "Entities [Entity Service]"
+        },
+        "entity": {
+          "id": "781974597172203520",
+          "name": "Services - B2B"
+        }
+      },
+      {
+        "domain": {
+          "description": "Brands and Companies",
+          "id": "47",
+          "name": "Brand"
+        },
+        "entity": {
+          "id": "10029202046",
+          "name": "Huawei"
+        }
+      },
+      {
+        "domain": {
+          "description": "A taxonomy of user interests. ",
+          "id": "131",
+          "name": "Unified Twitter Taxonomy"
+        },
+        "entity": {
+          "id": "10029202046",
+          "name": "Huawei"
+        }
+      }
+    ],
+    "conversation_id": "2107593023869841447",
+    "created_at": "2026-10-06T22:05:08.000Z",
+    "display_text_range": [
+      0,
+      93
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T23:05:08.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2107593023869841447"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "x.com/sakura2333owo/…",
+          "end": 117,
+          "expanded_url": "https://twitter.com/sakura2333owo/status/2107449891140387275",
+          "start": 94,
+          "url": "https://t.co/rAEx5h43f4"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107593023869841447",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107449891140387275",
+        "type": "quoted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "其实我本来打算买华为的！因为感觉父母那辈可能对华为就是更喜欢一点（？  \n但是华为的鸿蒙系统我又害怕我弟学校里一些小程序还有学校自己做的那种偏僻软件下载不了 最后还是买了雷军手机 ㅇㅅㅇ https://t.co/rAEx5h43f4"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 2048,
+        "media_key": "3_2107449879350140928",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HT8qf-Ca4AA7-QB.jpg",
+        "width": 1536
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1508447794537070595",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Top level entities that describe a Brands industry",
+              "id": "45",
+              "name": "Brand Vertical"
+            },
+            "entity": {
+              "id": "781974597226799105",
+              "name": "B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Entity Service top level domain, every item that is in Entity Service should be in this domain",
+              "id": "30",
+              "name": "Entities [Entity Service]"
+            },
+            "entity": {
+              "id": "781974597172203520",
+              "name": "Services - B2B"
+            }
+          },
+          {
+            "domain": {
+              "description": "Brands and Companies",
+              "id": "47",
+              "name": "Brand"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          },
+          {
+            "domain": {
+              "description": "A taxonomy of user interests. ",
+              "id": "131",
+              "name": "Unified Twitter Taxonomy"
+            },
+            "entity": {
+              "id": "10029202046",
+              "name": "Huawei"
+            }
+          }
+        ],
+        "conversation_id": "2107593023869841447",
+        "created_at": "2026-10-06T22:05:08.000Z",
+        "display_text_range": [
+          0,
+          93
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T23:05:08.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107593023869841447"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "x.com/sakura2333owo/…",
+              "end": 117,
+              "expanded_url": "https://twitter.com/sakura2333owo/status/2107449891140387275",
+              "start": 94,
+              "url": "https://t.co/rAEx5h43f4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107593023869841447",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107449891140387275",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "其实我本来打算买华为的！因为感觉父母那辈可能对华为就是更喜欢一点（？  \n但是华为的鸿蒙系统我又害怕我弟学校里一些小程序还有学校自己做的那种偏僻软件下载不了 最后还是买了雷军手机 ㅇㅅㅇ https://t.co/rAEx5h43f4"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2107449879350140928"
+          ]
+        },
+        "author_id": "1508447794537070595",
+        "conversation_id": "2107449891140387275",
+        "created_at": "2026-10-06T12:36:23.000Z",
+        "display_text_range": [
+          0,
+          20
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T13:36:23.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2107449891140387275"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/XIXgwuSwvs",
+              "end": 44,
+              "expanded_url": "https://x.com/Sakura2333owo/status/2107449891140387275/photo/1",
+              "media_key": "3_2107449879350140928",
+              "start": 21,
+              "url": "https://t.co/XIXgwuSwvs"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107449891140387275",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2107449879350140928"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 11037,
+          "like_count": 418,
+          "quote_count": 1,
+          "reply_count": 148,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "给爸妈买了手机和剃须刀ㅇㅅㅇ我是不是很帅 https://t.co/XIXgwuSwvs"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-03-28T14:16:13.000Z",
+        "description": "ꧦ𐅁𐀸𐋠𛰙᭜𖫴𖫰𖫱𖫳𖫲𖫲𖫳𖫴𖫰𖫱꛰ﯩᩝ︪᭜𖫴𖫰𖫱𖫳𖫲𖫲𖫳𖫴𖫰𖫱꛰ީᩝ𛰚 𓊆ྀི☆雑垢┆͓̽自撮┆͓̽絵┆͓̽アキバ系┆͓̽𝕙𝕚𝕜𝕚𝕜𝕠𝕞𝕠𝕣𝕚❤︎𓊇ྀི 🩵☁️💤All my social media accounts☞🔗",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/Sakura2333owo",
+                "end": 23,
+                "expanded_url": "https://lit.link/Sakura2333owo",
+                "start": 0,
+                "url": "https://t.co/2M16SibY8S"
+              }
+            ]
+          }
+        },
+        "id": "1508447794537070595",
+        "is_identity_verified": false,
+        "location": "幻想鄉-貓貓国",
+        "most_recent_tweet_id": "2107593023869841447",
+        "name": "☆猫猫国国王桜夏一世☆",
+        "pinned_tweet_id": "2003386674555027508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1508447794537070595/1744903565",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1980834681206472704/UM9p3GjZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36992,
+          "following_count": 294,
+          "like_count": 7944,
+          "listed_count": 80,
+          "media_count": 1220,
+          "tweet_count": 5563
+        },
+        "url": "https://t.co/2M16SibY8S",
+        "username": "Sakura2333owo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

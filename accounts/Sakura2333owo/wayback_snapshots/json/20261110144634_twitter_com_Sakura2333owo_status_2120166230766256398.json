@@ -1,0 +1,197 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2120166099237076994"
+      ]
+    },
+    "author_id": "1508447794537070595",
+    "conversation_id": "2120166230766256398",
+    "created_at": "2026-11-10T14:46:34.000Z",
+    "display_text_range": [
+      0,
+      72
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-10T15:46:34.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2120166230766256398"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/hroGX7WVvx",
+          "end": 96,
+          "expanded_url": "https://x.com/Sakura2333owo/status/2120166230766256398/video/1",
+          "media_key": "13_2120166099237076994",
+          "start": 73,
+          "url": "https://t.co/hroGX7WVvx"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2120166230766256398",
+    "lang": "und",
+    "media_metadata": [
+      {
+        "media_key": "13_2120166099237076994"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 4,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "‌◣　　　　█\n█　◥████◣\n█　　　　█\n█　　◢███◤\n█　　█　█\n█◤　◥█◤\n\n◣　　　◥◣\n█　　　　█\n◥◣◢　　◤\n　◥█ https://t.co/hroGX7WVvx"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 23950,
+        "height": 480,
+        "media_key": "13_2120166099237076994",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2120166099237076994/img/wUQ1cMir-jSekM3r.jpg",
+        "public_metrics": {
+          "view_count": 0
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 256000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120166099237076994/vid/avc1/480x270/h7bs3TWpZqJqBbew.mp4"
+          },
+          {
+            "bit_rate": 832000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120166099237076994/vid/avc1/640x360/oX1nYnB1QMPIQnd9.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2120166099237076994/vid/avc1/854x480/U1_nuEbO3kGBm1SH.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2120166099237076994/pl/tlCVCVJkQScbXjNJ.m3u8"
+          }
+        ],
+        "width": 854
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2120166099237076994"
+          ]
+        },
+        "author_id": "1508447794537070595",
+        "conversation_id": "2120166230766256398",
+        "created_at": "2026-11-10T14:46:34.000Z",
+        "display_text_range": [
+          0,
+          72
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-10T15:46:34.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2120166230766256398"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/hroGX7WVvx",
+              "end": 96,
+              "expanded_url": "https://x.com/Sakura2333owo/status/2120166230766256398/video/1",
+              "media_key": "13_2120166099237076994",
+              "start": 73,
+              "url": "https://t.co/hroGX7WVvx"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2120166230766256398",
+        "lang": "und",
+        "media_metadata": [
+          {
+            "media_key": "13_2120166099237076994"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "‌◣　　　　█\n█　◥████◣\n█　　　　█\n█　　◢███◤\n█　　█　█\n█◤　◥█◤\n\n◣　　　◥◣\n█　　　　█\n◥◣◢　　◤\n　◥█ https://t.co/hroGX7WVvx"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-03-28T14:16:13.000Z",
+        "description": "ꧦ𐅁𐀸𐋠𛰙᭜𖫴𖫰𖫱𖫳𖫲𖫲𖫳𖫴𖫰𖫱꛰ﯩᩝ︪᭜𖫴𖫰𖫱𖫳𖫲𖫲𖫳𖫴𖫰𖫱꛰ީᩝ𛰚 𓊆ྀི☆雑垢┆͓̽自撮┆͓̽絵┆͓̽アキバ系┆͓̽𝕙𝕚𝕜𝕚𝕜𝕠𝕞𝕠𝕣𝕚❤︎𓊇ྀི 🩵☁️💤All my social media accounts☞🔗",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/Sakura2333owo",
+                "end": 23,
+                "expanded_url": "https://lit.link/Sakura2333owo",
+                "start": 0,
+                "url": "https://t.co/2M16SibY8S"
+              }
+            ]
+          }
+        },
+        "id": "1508447794537070595",
+        "is_identity_verified": false,
+        "location": "幻想鄉-貓貓国",
+        "most_recent_tweet_id": "2120166230766256398",
+        "name": "☆猫猫国国王桜夏一世☆",
+        "pinned_tweet_id": "2003386674555027508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1508447794537070595/1744903565",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2107610171379945472/b7zHe-oJ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36741,
+          "following_count": 292,
+          "like_count": 7969,
+          "listed_count": 81,
+          "media_count": 1226,
+          "tweet_count": 5586
+        },
+        "url": "https://t.co/2M16SibY8S",
+        "username": "Sakura2333owo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

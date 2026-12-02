@@ -1,0 +1,248 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "1508447794537070595",
+    "conversation_id": "2107449891140387275",
+    "created_at": "2026-10-06T13:32:15.000Z",
+    "display_text_range": [
+      15,
+      33
+    ],
+    "edit_controls": {
+      "editable_until": "2026-10-06T14:32:15.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2107463953551143377"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 14,
+          "id": "2003436092046131200",
+          "start": 0,
+          "username": "OpheliaLiBaka"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2107463953551143377",
+    "in_reply_to_user_id": "2003436092046131200",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2107462586816225549",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@OpheliaLiBaka 有这份心爸妈就一定会开心的！！！🩵🩵"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1508447794537070595",
+        "conversation_id": "2107449891140387275",
+        "created_at": "2026-10-06T13:32:15.000Z",
+        "display_text_range": [
+          15,
+          33
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T14:32:15.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107463953551143377"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "2003436092046131200",
+              "start": 0,
+              "username": "OpheliaLiBaka"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107463953551143377",
+        "in_reply_to_user_id": "2003436092046131200",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107462586816225549",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@OpheliaLiBaka 有这份心爸妈就一定会开心的！！！🩵🩵"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2003436092046131200",
+        "conversation_id": "2107449891140387275",
+        "created_at": "2026-10-06T13:26:50.000Z",
+        "display_text_range": [
+          15,
+          43
+        ],
+        "edit_controls": {
+          "editable_until": "2026-10-06T14:26:50.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2107462586816225549"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 14,
+              "id": "1508447794537070595",
+              "start": 0,
+              "username": "Sakura2333owo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2107462586816225549",
+        "in_reply_to_user_id": "1508447794537070595",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 5,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2107449891140387275",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@Sakura2333owo 好強，可惜我第一個月工資沒那麼多我想等以後有錢了給爸媽換"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2022-03-28T14:16:13.000Z",
+        "description": "ꧦ𐅁𐀸𐋠𛰙᭜𖫴𖫰𖫱𖫳𖫲𖫲𖫳𖫴𖫰𖫱꛰ﯩᩝ︪᭜𖫴𖫰𖫱𖫳𖫲𖫲𖫳𖫴𖫰𖫱꛰ީᩝ𛰚 𓊆ྀི☆雑垢┆͓̽自撮┆͓̽絵┆͓̽アキバ系┆͓̽𝕙𝕚𝕜𝕚𝕜𝕠𝕞𝕠𝕣𝕚❤︎𓊇ྀི 🩵☁️💤All my social media accounts☞🔗",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "lit.link/Sakura2333owo",
+                "end": 23,
+                "expanded_url": "https://lit.link/Sakura2333owo",
+                "start": 0,
+                "url": "https://t.co/2M16SibY8S"
+              }
+            ]
+          }
+        },
+        "id": "1508447794537070595",
+        "is_identity_verified": false,
+        "location": "幻想鄉-貓貓国",
+        "most_recent_tweet_id": "2107463953551143377",
+        "name": "☆猫猫国国王桜夏一世☆",
+        "pinned_tweet_id": "2003386674555027508",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1508447794537070595/1744903565",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1980834681206472704/UM9p3GjZ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 36992,
+          "following_count": 294,
+          "like_count": 7906,
+          "listed_count": 80,
+          "media_count": 1220,
+          "tweet_count": 5559
+        },
+        "url": "https://t.co/2M16SibY8S",
+        "username": "Sakura2333owo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2025-12-23T12:03:04.000Z",
+        "description": "我是古希臘掌管🍟的神。\n(➕qq or wx🚪10rmb)只是聊天的话直接私聊就行\n可以找我談談心 ╰(´︶`)╯，只要我在的話都可以陪你聊聊～\n（主要是沒什麼人陪我說話，也不太會聊天，如果不小心說錯話的話請別太在意，阿巴阿巴 (｡•́︿•̀｡)傻逼台獨死一邊\n如果有幫助到你的話歡迎關注我！",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "pixiv.net/users/88768743",
+                "end": 23,
+                "expanded_url": "https://www.pixiv.net/users/88768743",
+                "start": 0,
+                "url": "https://t.co/Mvnt5vDvnw"
+              }
+            ]
+          }
+        },
+        "id": "2003436092046131200",
+        "is_identity_verified": false,
+        "location": "Cyberstan",
+        "most_recent_tweet_id": "2107462774406177013",
+        "name": "马桶里的土豆地雷",
+        "pinned_tweet_id": "2106225363080929302",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2003436092046131200/1789574258",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2100139555173351424/3br6BwW6_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 523,
+          "following_count": 1890,
+          "like_count": 7225,
+          "listed_count": 0,
+          "media_count": 352,
+          "tweet_count": 2787
+        },
+        "url": "https://t.co/Mvnt5vDvnw",
+        "username": "OpheliaLiBaka",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
